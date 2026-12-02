@@ -9,7 +9,7 @@ import os
 
 ENTRY = """Midnight Brown-Butter Cinnamon Toast
 
-One thick slice of white bread. Spread 1 tbsp soft butter over it, edge to edge. Mix 1 tsp sugar with 1/4 tsp cinnamon and a pinch of flaky sea salt, then sprinkle it all over. Toast butter-side down in a hot dry pan for 2 minutes, until the edges turn golden and crisp and the kitchen smells like a bakery at midnight. Flip for 30 seconds to warm the top. Eat it hot, straight from the pan - sugar crackling, butter pooling, cinnamon glowing. The simplest midnight hug, ready in 3 minutes."""
+One thick slice of white bread. Spread 1 tbsp soft butter over it, edge to edge. Mix 1 tsp sugar with 1/4 tsp cinnamon and a pinch of flaky sea salt, then sprinkle it all over. Toast butter-side down in a hot dry pan for 2 minutes, until the edges turn golden and crisp and the kitchen smells like a bakery at midnight. Flip for 30 seconds to warm the top. Eat it hot, straight from the pan - sugar crackling, butter pooling, cinnamon glowing. The simplest midnight hug - ready in 3 minutes, gone in one."""
 
 def main():
     os.makedirs("/output", exist_ok=True)
